@@ -1,5 +1,5 @@
 {
-  "name": "qiaomu-blog-opensource",
+  "name": "korn-blog",
   "version": "0.1.0",
   "private": false,
   "scripts": {
@@ -65,15 +65,15 @@
     "vitest": "^4.1.5",
     "wrangler": "^4.84.1"
   },
-  "description": "Open-source Cloudflare blog starter with Next.js 16, D1, R2, built-in themes, and AI provider presets.",
+  "description": "Korn's 分享间 — AI 知识分享 / 博客解析 / 随笔。基于 qiaomu-blog-opensource 二次开发的中英双语博客。",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/joeseesun/qiaomu-blog-opensource.git"
+    "url": "git+https://github.com/kornpng/qiaomu-blog-opensource.git"
   },
-  "homepage": "https://github.com/joeseesun/qiaomu-blog-opensource",
+  "homepage": "https://korn.best",
   "bugs": {
-    "url": "https://github.com/joeseesun/qiaomu-blog-opensource/issues"
+    "url": "https://github.com/kornpng/qiaomu-blog-opensource/issues"
   },
   "cloudflare": {
     "bindings": {

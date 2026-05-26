@@ -38,8 +38,8 @@ function EditorialNavBar({
   navLinks: SiteNavLink[]
 }) {
   const defaultLinks = [
-    { label: 'GitHub', url: 'https://github.com/joeseesun/', openInNewTab: true },
-    { label: 'Twitter', url: 'https://x.com/vista8/', openInNewTab: true },
+    { label: 'GitHub', url: 'https://github.com/kornpng', openInNewTab: true },
+    { label: '小红书', url: 'https://xhslink.com/m/1gbLMthUv8B', openInNewTab: true },
     { label: 'RSS', url: '/feed.xml', openInNewTab: false },
   ]
   const links = navLinks.length > 0 ? navLinks : defaultLinks
@@ -126,7 +126,7 @@ export function HomeVariantB({
             fontFamily: '"Noto Serif SC", "Source Han Serif SC", Georgia, serif',
             color: FG,
           }}>
-            乔木<span style={{ color: ACCENT }}>·</span>博客
+            Korn&apos;s<span style={{ color: ACCENT }}>·</span>分享间
           </h1>
         </Link>
         <div className="editorial-masthead-meta" style={{
@@ -138,7 +138,7 @@ export function HomeVariantB({
           fontFamily: '"JetBrains Mono", ui-monospace, monospace',
           letterSpacing: '0.05em',
         }}>
-          <span>AI · PRODUCT · INDEPENDENT THINKING</span>
+          <span>AI · 解析 · 随笔 · 中英双语</span>
           <span>{posts.length} ARTICLES</span>
         </div>
       </div>
@@ -361,7 +361,7 @@ export function HomeVariantB({
         fontFamily: '"JetBrains Mono", ui-monospace, monospace',
         letterSpacing: '0.1em',
       }}>
-        <span>© {new Date().getFullYear()} 乔木博客</span>
+        <span>© {new Date().getFullYear()} Korn&apos;s 分享间</span>
         <span>独立 · 不商业化 · RSS 友好</span>
       </div>
 

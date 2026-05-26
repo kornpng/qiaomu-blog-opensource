@@ -1,11 +1,11 @@
 {
-  "name": "乔木博客",
-  "short_name": "乔木博客",
-  "description": "记录思考，分享所学，留住当下。技术、生活、读书笔记的数字花园。",
+  "name": "Korn's 分享间",
+  "short_name": "Korn's 分享间",
+  "description": "AI 知识分享 · 博客解析 · 随笔。Korn 的中英双语写作空间。",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#000000",
+  "background_color": "#f6f3ed",
+  "theme_color": "#c44a2a",
   "icons": [
     {
       "src": "/icon-192.png",

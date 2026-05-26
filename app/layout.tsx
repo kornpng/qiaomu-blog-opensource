@@ -40,10 +40,10 @@ const DEFAULT_SITE_OG_IMAGE = resolveDefaultSiteCoverImage(SITE_URL)
 export const metadata: Metadata = {
   metadataBase: getSiteUrlObject(),
   title: {
-    default: '乔木博客',
-    template: '%s · 乔木博客',
+    default: "Korn's 分享间",
+    template: "%s · Korn's 分享间",
   },
-  description: '记录思考，分享所学，留住当下。技术、生活、读书笔记的数字花园。',
+  description: 'AI 知识分享 · 博客解析 · 随笔。Korn 的中英双语写作空间。',
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -64,24 +64,22 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'zh_CN',
     url: SITE_URL,
-    siteName: '乔木博客',
-    title: '乔木博客',
-    description: '记录思考，分享所学，留住当下。技术、生活、读书笔记的数字花园。',
+    siteName: "Korn's 分享间",
+    title: "Korn's 分享间",
+    description: 'AI 知识分享 · 博客解析 · 随笔。Korn 的中英双语写作空间。',
     images: [
       {
         url: DEFAULT_SITE_OG_IMAGE,
         width: 1280,
         height: 720,
-        alt: '乔木博客',
+        alt: "Korn's 分享间",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@vista8',
-    creator: '@vista8',
-    title: '乔木博客',
-    description: '记录思考，分享所学，留住当下。技术、生活、读书笔记的数字花园。',
+    title: "Korn's 分享间",
+    description: 'AI 知识分享 · 博客解析 · 随笔。Korn 的中英双语写作空间。',
     images: [DEFAULT_SITE_OG_IMAGE],
   },
 };
