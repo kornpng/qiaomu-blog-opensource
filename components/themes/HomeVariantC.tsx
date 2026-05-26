@@ -34,8 +34,8 @@ function TerminalHeader({
   navLinks: SiteNavLink[]
 }) {
   const defaultLinks = [
-    { label: '~/github', url: 'https://github.com/joeseesun/', openInNewTab: true },
-    { label: '~/twitter', url: 'https://x.com/vista8/', openInNewTab: true },
+    { label: '~/github', url: 'https://github.com/kornpng', openInNewTab: true },
+    { label: '~/xhs', url: 'https://xhslink.com/m/1gbLMthUv8B', openInNewTab: true },
     { label: '~/rss', url: '/feed.xml', openInNewTab: false },
   ]
   const links = navLinks.length > 0
@@ -55,7 +55,7 @@ function TerminalHeader({
       {/* Left: terminal prompt */}
       <div className="terminal-home-prompt" style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
         <span style={{ width: 10, height: 10, borderRadius: '50%', background: ACCENT, display: 'inline-block', boxShadow: `0 0 10px ${ACCENT}` }} />
-        <Link href="/" style={{ color: MUTED, textDecoration: 'none' }}>qiaomu@blog:~$</Link>
+        <Link href="/" style={{ color: MUTED, textDecoration: 'none' }}>korn@blog:~$</Link>
         <span style={{ color: FG }}>./serve --port=443</span>
       </div>
 
@@ -115,7 +115,7 @@ export function HomeVariantC({
   const [cursorOn, setCursorOn] = useState(true)
   const [typed, setTyped] = useState('')
   const [hoverId, setHoverId] = useState<string | null>(null)
-  const fullText = '独立 · AI · 产品 · 思考'
+  const fullText = 'AI · 解析 · 随笔 · bilingual'
 
   useEffect(() => {
     const iv = setInterval(() => setCursorOn(c => !c), 530)
@@ -174,13 +174,13 @@ export function HomeVariantC({
             overflow: 'hidden',
           }}>
 {`  ┌────────────────────────────────────┐
-  │  QIAOMU BLOG  ·  乔木博客          │
-  │  ~/posts  —  reading the future     │
+  │  KORN'S BLOG  ·  Korn 的分享间      │
+  │  ~/posts  —  AI · 解析 · 随笔       │
   └────────────────────────────────────┘`}
           </div>
           <div className="terminal-banner-meta" style={{ marginTop: 14, fontSize: 14, display: 'flex', alignItems: 'center', gap: 10 }}>
             <span style={{ color: ACCENT2 }}>&gt;</span>
-            <span style={{ color: FG }}>乔木博客</span>
+            <span style={{ color: FG }}>Korn&apos;s 分享间</span>
             <span style={{ color: MUTED }}>{'//'}</span>
             <span style={{ color: MUTED }}>
               {typed}
